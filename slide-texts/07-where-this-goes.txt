@@ -1,0 +1,47 @@
+# Slide 07: Where this goes
+# Edit only the text under each [number]. Keep the [number] lines.
+# *word* = pink italic accent. A new line = a line break on the slide.
+# Leave any <tags> in place. Lines starting with # are ignored.
+
+[07.1]
+07 / Where this goes
+
+[07.2]
+Better data. Better *matches.*
+
+[07.3]
+Weekly check-ins
+
+[07.4]
+Placement outcomes
+
+[07.5]
+Match prediction
+
+[07.6]
+Stronger placements
+
+[07.7]
+INSIDE YOUR EXISTING SYSTEMS
+
+[07.8]
+Smarter matching
+
+
+[07.10]
+Now
+
+[07.11]
+Every industry is adopting AI. Agencies that move first pull ahead.
+
+[07.12]
+Matching
+
+[07.13]
+What really happens in each placement improves who you match next.
+
+[07.14]
+With you
+
+[07.15]
+Founding agencies decide what we build next.

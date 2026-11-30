@@ -1,62 +1,62 @@
-# Slide 09: Your 90-day founding pilot
+# Slide 10: Your 90-day founding pilot
 # Edit only the text under each [number]. Keep the [number] lines.
 # *word* = pink italic accent. A new line = a line break on the slide.
 # Leave any <tags> in place. Lines starting with # are ignored.
 
-[09.1]
-09 / Your founding pilot
+[10.1]
+10 / Your founding pilot
 
-[09.2]
+[10.2]
 Your 90-day founding *pilot.*
 
-[09.3]
+[10.3]
 One region. Clear success criteria.
 
-[09.4]
+[10.4]
 1
 
-[09.5]
+[10.5]
 2
 
-[09.6]
+[10.6]
 3
 
-[09.7]
+[10.7]
 4
 
-[09.8]
+[10.8]
 5
 
-[09.9]
+[10.9]
 Week 1
 
-[09.10]
+[10.10]
 Scope, region,
 success criteria.
 
-[09.11]
+[10.11]
 Weeks 2 to 3
 
-[09.12]
+[10.12]
 Families and
 au pairs join.
 
-[09.13]
+[10.13]
 Weeks 4 to 11
 
-[09.14]
+[10.14]
 Early warnings.
 Review every two weeks.
 
-[09.15]
+[10.15]
 Week 12
 
-[09.16]
+[10.16]
 Results and decision.
 
-[09.17]
+[10.17]
 Roll out
 
-[09.18]
+[10.18]
 Every region.
 Founding price.

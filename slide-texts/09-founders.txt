@@ -1,33 +1,33 @@
-# Slide 08: Founders
+# Slide 09: Founders
 # Edit only the text under each [number]. Keep the [number] lines.
 # *word* = pink italic accent. A new line = a line break on the slide.
 # Leave any <tags> in place. Lines starting with # are ignored.
 
-[08.1]
-08 / Founders
+[09.1]
+09 / Founders
 
-[08.2]
+[09.2]
 The people behind *Culvay.*
 
-[08.3]
+[09.3]
 Celina Sawizki
 
-[08.4]
+[09.4]
 Co-founder · Former au pair
 
-[08.5]
+[09.5]
 Psychology, Entrepreneurship & CS
 Temple University
 <span>WHY US Ambassador
 European Innovation Academy alumna</span>
 
-[08.6]
+[09.6]
 Mukul Natarajan
 
-[08.7]
+[09.7]
 Co-founder · Engineering
 
-[08.8]
+[09.8]
 CS & Business
 University of Maryland
 <span>AI/ML Engineer</span>

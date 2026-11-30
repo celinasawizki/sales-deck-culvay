@@ -1,40 +1,40 @@
-# Slide 07: Simple pricing. Families always free.
+# Slide 08: Simple pricing. Families always free.
 # Edit only the text under each [number]. Keep the [number] lines.
 # *word* = pink italic accent. A new line = a line break on the slide.
 # Leave any <tags> in place. Lines starting with # are ignored.
 
-[07.1]
-07 / Pricing
+[08.1]
+08 / Pricing
 
-[07.2]
+[08.2]
 Start free. Families always *free.*
 
-[07.3]
+[08.3]
 The founding agency pays
 
-[07.4]
+[08.4]
 $0
 
-[07.5]
+[08.5]
 for a 90-day pilot
 
-[07.6]
+[08.6]
 After the pilot
 
-[07.7]
+[08.7]
 Discounted founding price for 24 months
 
-[07.8]
+[08.8]
 Agency leadership
 
-[07.9]
+[08.9]
 Coordinators
 
-[07.10]
+[08.10]
 Free for 90 days
 
-[07.11]
+[08.11]
 Au pairs and host families
 
-[07.12]
+[08.12]
 Free

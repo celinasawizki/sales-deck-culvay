@@ -1,21 +1,21 @@
-# Slide 10: The offer
+# Slide 11: The offer
 # Edit only the text under each [number]. Keep the [number] lines.
 # *word* = pink italic accent. A new line = a line break on the slide.
 # Leave any <tags> in place. Lines starting with # are ignored.
 
-[10.1]
-10 / The offer
+[11.1]
+11 / The offer
 
-[10.2]
+[11.2]
 A free pilot for
 *one agency.*
 
-[10.3]
+[11.3]
 90 days. One region.
 Walk away if it does not work.
 
-[10.4]
+[11.4]
 Let's talk <span aria-hidden="true">↗</span>
 
-[10.5]
+[11.5]
 info@culvay.com
