@@ -2,3 +2,6 @@
 review/
 *.zip
 .vercel
+.env*
+node_modules
+package-lock.json

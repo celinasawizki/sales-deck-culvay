@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culvay · Founding Pilot</title><link rel="icon" href="/assets/signet.png"><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Inter;src:url(/assets/inter.woff2)}
+@font-face{font-family:Instrument;src:url(/assets/serif.woff2);font-style:italic}
+:root{--bg:#090909;--ink:#f6f2ed;--soft:#d4cbca;--muted:#aaa;--blush:#f1b9c4;--rose:#c48d9b;--cherry:#91384f;--line:#ffffff1c}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.stage{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:96px 72px 72px;isolation:isolate}
+.stage:before{content:"";position:absolute;inset:0 0 0 30%;z-index:-1;background:linear-gradient(90deg,#090909 0%,#090909dd 18%,#09090970 50%,#09090920 85%),linear-gradient(0deg,#090909 0%,transparent 35%),url(/assets/family.jpg) 70% 36%/cover no-repeat}
+header{position:absolute;top:0;left:0;right:0;display:flex;justify-content:flex-end;padding:22px 52px}
+.label{font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:500;color:var(--muted);border:1px solid #ffffff25;border-radius:30px;padding:9px 14px}
+.copy{max-width:560px}
+.eyebrow{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--soft)}
+.identity{display:flex;align-items:center;margin:22px 0 22px}
+.identity img{width:150px;height:150px;object-fit:contain;margin:-40px -26px -40px -24px}
+.identity h1{font-size:84px;line-height:1;letter-spacing:-5px;font-weight:600;transform:translateY(3px)}
+h2{font-size:34px;line-height:1.2;letter-spacing:-1px;font-weight:400}
+em{font-family:Instrument,Georgia,serif;color:var(--blush);font-weight:400;font-size:1.22em;letter-spacing:-.02em}
+.sub{font-size:17px;line-height:1.5;color:var(--soft);margin-top:14px;max-width:440px}
+form{margin-top:34px;padding-top:26px;border-top:1px solid var(--line);display:flex;gap:10px;max-width:520px}
+input{flex:1;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#ffffff0d;border:1px solid #ffffff2e;border-radius:12px;padding:15px 16px;outline:none;transition:border-color .2s,background .2s}
+input::placeholder{color:#8a8084}
+input:focus{border-color:var(--blush);background:#ffffff14}
+button{font:inherit;font-size:16px;font-weight:600;color:#1c1214;background:var(--blush);border:0;border-radius:12px;padding:15px 22px;cursor:pointer;white-space:nowrap;transition:background .2s,transform .1s}
+button:hover{background:#f6cdd5}
+button:active{transform:translateY(1px)}
+.note{font-size:12px;color:var(--muted);margin-top:14px}
+.error{display:none;font-size:13px;color:var(--blush);margin-top:12px}
+.invalid .error{display:block}
+@media (max-width:720px){
+ .stage{padding:88px 20px 40px;justify-content:flex-end}
+ .stage:before{inset:0;background:linear-gradient(0deg,#090909 38%,#090909cc 60%,#09090940 100%),url(/assets/family.jpg) 60% 20%/cover no-repeat}
+ header{padding:18px 16px}
+ .identity img{width:110px;height:110px;margin:-30px -20px -30px -18px}
+ .identity h1{font-size:56px;letter-spacing:-3px}
+ h2{font-size:26px}
+ form{flex-direction:column}
+}
+</style></head>
+<body><div class="stage">
+<header><span class="label">Founding pilot · Culvay · 2026</span></header>
+<div class="copy">
+<p class="eyebrow">Founding agency pilot</p>
+<div class="identity"><img src="/assets/signet.png" alt=""><h1>CULVAY</h1></div>
+<h2>Placement and organizational <em>intelligence.</em></h2>
+<p class="sub">Enter your email to view the founding pilot deck.</p>
+<form method="post" action="/api/access" id="f">
+<label for="email" style="position:absolute;left:-9999px">Email</label>
+<input id="email" name="email" type="email" required autocomplete="email" placeholder="you@agency.com" autofocus>
+<button type="submit">View the deck <span aria-hidden="true">↗</span></button>
+</form>
+<p class="error">Please enter a valid email address.</p>
+<p class="note">We only use your email to follow up about the pilot.</p>
+</div>
+</div>
+<script>if(/[?&]invalid=1/.test(location.search))document.querySelector('.copy').classList.add('invalid')</script>
+</body></html>

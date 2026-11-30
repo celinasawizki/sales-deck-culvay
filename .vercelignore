@@ -8,3 +8,6 @@ placement-review.html
 Culvay-Placement-Review.pdf
 slide-texts
 .DS_Store
+node_modules
+.env*
+emails.sh
